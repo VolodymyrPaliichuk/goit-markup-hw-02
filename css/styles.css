@@ -2,7 +2,7 @@ body {
     font-family: 'Roboto', sans-serif;
     color: #2E2F42;
     background-color: #fff;
-    line-height: normal;
+    line-height: 1.5;
 
 }
 
@@ -45,7 +45,7 @@ letter-spacing: 0.02em;
 color: #2E2F42;
 }
 
-.nav-item:hover, .nav-item:focus {
+.nav-item a:hover, .nav-item a:focus {
     color: #404BBF;
 }
 
@@ -55,13 +55,12 @@ color: #2E2F42;
 
 .header-address {
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.02em;
 color: #434455;
 font-style: normal;
 
 }
-.address-link:hover, .address-link:focus {
+.address-link a:hover, .address-link a:focus {
     color: #404BBF;
 }
 
@@ -90,7 +89,6 @@ color: #FFFFFF;
 cursor: pointer;
 font-weight: 500;
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.04em;
 }
 
@@ -127,7 +125,6 @@ letter-spacing: 0.02em;
 
 .features-item-text {
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.02em;
 color: #434455;
 }
@@ -166,11 +163,10 @@ text-align: center;
 
 .team-position {
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.02em;
 text-align: center;
 color: #434455;
-}   
+} 
 
 /* #endregion Our Team */
 
@@ -205,7 +201,6 @@ letter-spacing: 0.02em;
 
 .projects-categori{
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.02em;
 color: #434455;
 }
@@ -228,7 +223,6 @@ background-color: #2E2F42;
 
 .footer-text {
 font-size: 16px;
-line-height: 1.5;
 letter-spacing: 0.02em;
 color: #F4F4FD;
 }
